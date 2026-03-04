@@ -1,3 +1,6 @@
+## Descrição
+Pequeno projeto da matéria de "Arquitetura de Software e Desenvolvimento Fullstack" em 6° termo BCC. Desenvolvido utilizando .NET com Entity Framework.
+
 ## Screenshots do funcionamento da API
 ### Visão geral
 <img width="1447" height="835" alt="Captura de tela 2026-03-04 202622" src="https://github.com/user-attachments/assets/0ba7afbb-c772-4c80-89e1-051b79ffd7f1" />
